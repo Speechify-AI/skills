@@ -2,10 +2,9 @@
 name: speechify-cookbook
 description: >
   Find the right Speechify cookbook recipe — minimal, runnable code for one
-  feature in one language. Use when the user wants "an example", "sample code",
-  "how do I do X with Speechify", or "a snippet" for a specific capability. Points
-  to recipes rather than a full app; for a complete clonable project see
-  `speechify-demos`.
+  feature in one language. Use when the user wants "an example", "a starter",
+  "sample code", "how do I do X with Speechify", or "a snippet" for a specific
+  capability. Points to recipes, not to full apps.
 license: MIT
 metadata:
   author: Speechify

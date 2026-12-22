@@ -41,4 +41,4 @@ detail; this file carries the golden rules that apply to all of them.
 - Plain HTTP only: the SDK packages (`speechify-api`, `@speechify/api`,
   `@speechify/api-sdk`) are no longer supported. Never install one (see `speechify-sdks`)
 - Recipes: the Speechify cookbook (see `speechify-cookbook`)
-- Runnable demos: the Speechify demos repo (see `speechify-demos`)
+- Framework guides (LiveKit, Pipecat, Vapi, Deepgram, Vercel AI SDK): `https://docs.speechify.ai/build/guides/integrations`
