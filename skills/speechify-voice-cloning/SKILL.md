@@ -36,7 +36,7 @@ consent for the source recording before proceeding.
    plus a `consent_recording` file (a spoken-consent clip, ~5–30s, ≤25 MB) when
    creating the voice. This is the default from `Speechify-Version: 2026-09-13`;
    omitting it returns a `400`.
-3. Create the voice — `POST /v1/voices` / `client.voices.create()`. Verify the
+3. Create the voice — `POST /v1/voices`. Verify the
    exact request shape live — it changes.
 4. Use the returned `voice_id` in `POST /v1/audio/speech` or the streaming
    endpoints, exactly like a stock voice. Cloned voices also appear in
