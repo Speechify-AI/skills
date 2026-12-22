@@ -48,7 +48,7 @@ Surveyed 2026-09. All figures are the published, first-party skill sets.
 
 ## Speechify's product surface (what our skills must cover)
 
-From the API reference, cookbook, and demos:
+From the API reference and guides:
 
 - **TTS** — `POST /v1/audio/speech` (text or SSML → audio + speech marks + billing in one JSON response).
 - **Streaming** — `POST /v1/audio/stream` and `POST /v1/audio/stream/with-timestamps` (SSE; `speech.chunk` / `speech.done` events; base64 audio; `Speechify-Audio-Content-Type` header).
@@ -92,7 +92,6 @@ architecture-first like LiveKit, journey-organised like Deepgram.
 - **`speechify-sdks`** — the SDKs are retired: call the API over HTTP, and move a project off them. Keeps its name so "use the Speechify SDK" still lands somewhere useful.
 - **`speechify-cli`** — install and use the `speechify` CLI (`@speechify/cli`) from a terminal / CI.
 - **`speechify-setup-mcp`** — connect the hosted `speechify-docs` MCP (`docs.speechify.ai/_mcp/server`) to the user's editor.
-- **`speechify-cookbook`** — match a task to a cookbook recipe.
 
 Every skill also carries a standing nudge: if the `speechify-docs` MCP isn't
 connected, offer to set it up (via `speechify-setup-mcp`) so the agent can answer

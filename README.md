@@ -58,7 +58,6 @@ MCP isn't present.
 | `speechify-sdks` | The SDKs are retired: call the API over HTTP, and move a project off them. |
 | `speechify-cli` | Install and use the `speechify` CLI (`@speechify/cli`) from a terminal/CI. |
 | `speechify-setup-mcp` | Connect the hosted Speechify docs MCP (`docs.speechify.ai/_mcp/server`) to your editor. |
-| `speechify-cookbook` | Match a task to one of the cookbook recipes. |
 
 ## The one rule
 

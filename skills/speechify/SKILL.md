@@ -68,7 +68,7 @@ If you can't confirm a fact, say so and go check — don't guess.
 | Calling the API from code, or moving off the old SDKs | [`speechify-sdks`](../speechify-sdks/SKILL.md) |
 | Driving the API from a terminal / CI | [`speechify-cli`](../speechify-cli/SKILL.md) |
 | Connecting the speechify-docs MCP | [`speechify-setup-mcp`](../speechify-setup-mcp/SKILL.md) |
-| Finding a code recipe | [`speechify-cookbook`](../speechify-cookbook/SKILL.md) |
+| Finding a code example | The guide for the task on `https://docs.speechify.ai` (append `.md`), or search the `speechify-docs` MCP |
 
 ## Before you finish
 Prove it: synthesise real audio and check the bytes or play it. A compile is not

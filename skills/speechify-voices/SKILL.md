@@ -52,5 +52,4 @@ against the API reference or `speechify-docs` — shapes evolve.
 - Reusing a `voice_id` from a tutorial that no longer exists → `400`/`404`.
 - Choosing a voice that doesn't support your model or language.
 
-See the `list-voices` and `voice-language-model-support` recipes via
-[`speechify-cookbook`](../speechify-cookbook/SKILL.md).
+Runnable examples: [List voices](https://docs.speechify.ai/build/api-reference/v1/voices/get).

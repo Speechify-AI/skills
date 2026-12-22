@@ -63,4 +63,4 @@ off `start`/`end` instead of `start_time`/`end_time` is the classic broken parse
 - Off-by-one between character-level and word-level marks — pick the granularity
   your UI needs.
 
-See the `speech-marks` recipe via [`speechify-cookbook`](../speechify-cookbook/SKILL.md).
+Runnable examples: [Speech marks](https://docs.speechify.ai/build/guides/text-to-speech/speech-marks).

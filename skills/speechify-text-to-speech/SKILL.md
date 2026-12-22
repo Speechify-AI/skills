@@ -68,8 +68,8 @@ base64 to write the audio file. (Confirm the current field set against the live
 API reference.)
 
 ## In Python or TypeScript
-Call the same endpoint with `requests` or `fetch`. The `quickstart` recipe has both
-([`speechify-cookbook`](../speechify-cookbook/SKILL.md)). Do not install
+Call the same endpoint with `requests` or `fetch`. The [quickstart](https://docs.speechify.ai/build/text-to-speech-quickstart)
+has both. Do not install
 `speechify-api` or `@speechify/api`: they are no longer supported
 ([`speechify-sdks`](../speechify-sdks/SKILL.md)).
 
