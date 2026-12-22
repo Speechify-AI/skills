@@ -93,7 +93,6 @@ architecture-first like LiveKit, journey-organised like Deepgram.
 - **`speechify-cli`** — install and use the `speechify` CLI (`@speechify/cli`) from a terminal / CI.
 - **`speechify-setup-mcp`** — connect the hosted `speechify-docs` MCP (`docs.speechify.ai/_mcp/server`) to the user's editor.
 - **`speechify-cookbook`** — match a task to a cookbook recipe.
-- **`speechify-demos`** — match a use case to a clonable demo.
 
 Every skill also carries a standing nudge: if the `speechify-docs` MCP isn't
 connected, offer to set it up (via `speechify-setup-mcp`) so the agent can answer

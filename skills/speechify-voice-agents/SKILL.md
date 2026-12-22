@@ -35,22 +35,24 @@ come from the framework, not Speechify.
 4. **Handle barge-in.** When the user interrupts, stop the current synthesis/
    playback promptly.
 
-## Framework starting points (clone the demo)
-Speechify ships runnable integration demos — start from the one that matches and
-adapt. Find them via [`speechify-demos`](../speechify-demos/SKILL.md):
+## Framework starting points
+Each guide has the current install steps, config and code. Append `.md` to read
+one as Markdown.
 
-- **LiveKit** — `livekit-voice-agent-node`, `livekit-voice-agent-python`, `livekit-agent-speechify-python`
-- **Pipecat** — `pipecat-agent-speechify`
-- **Vapi** — `vapi-custom-voice`
-- **Twilio** — `twilio-call-streaming`, `ivr-ssml` (telephony; use `ulaw_8000`)
-- **Vercel AI SDK** — `ai-sdk-speechify-speech`, `vercel-ai-sdk`
-- **Mastra** — `mastra-agent-speechify`
-- Broader showcase — `voice-agent-showcase`
+- **LiveKit**: https://docs.speechify.ai/build/guides/integrations/livekit
+- **Pipecat**: https://docs.speechify.ai/build/guides/integrations/pipecat
+- **Vapi**: https://docs.speechify.ai/build/guides/integrations/vapi
+- **Deepgram**: https://docs.speechify.ai/build/guides/integrations/deepgram
+- **Vercel AI SDK**: https://docs.speechify.ai/build/guides/integrations/vercel-ai-sdk
+- **Twilio and other telephony**: no guide; stream `ulaw_8000` from
+  `/v1/audio/stream` into the call.
+
+The `Speechify-AI/demos` repo is archived. Don't start a project from it.
 
 ## Verify first
 Integration adapters and their config (voice IDs, model names, format flags)
-change with SDK/framework versions. Confirm the current wiring from the demo's
-README and `speechify-docs` rather than from memory.
+change with SDK/framework versions. Confirm the current wiring from the guide
+or `speechify-docs` rather than from memory.
 
 ## Common mistakes
 - Batching full TTS before playback → high perceived latency. Stream.

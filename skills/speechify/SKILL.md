@@ -69,7 +69,6 @@ If you can't confirm a fact, say so and go check — don't guess.
 | Driving the API from a terminal / CI | [`speechify-cli`](../speechify-cli/SKILL.md) |
 | Connecting the speechify-docs MCP | [`speechify-setup-mcp`](../speechify-setup-mcp/SKILL.md) |
 | Finding a code recipe | [`speechify-cookbook`](../speechify-cookbook/SKILL.md) |
-| Finding a runnable demo to clone | [`speechify-demos`](../speechify-demos/SKILL.md) |
 
 ## Before you finish
 Prove it: synthesise real audio and check the bytes or play it. A compile is not

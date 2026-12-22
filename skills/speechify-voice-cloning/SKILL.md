@@ -53,6 +53,4 @@ List your cloned voices with `GET /v1/voices` (they appear alongside stock voice
   ([`speechify-models`](../speechify-models/SKILL.md)).
 - Cloning without consent.
 
-See the `voice-cloning` recipe via [`speechify-cookbook`](../speechify-cookbook/SKILL.md)
-and the `next-voice-cloning-app` / `voice-cloning-narration` demos via
-[`speechify-demos`](../speechify-demos/SKILL.md).
+See the `voice-cloning` recipe via [`speechify-cookbook`](../speechify-cookbook/SKILL.md).

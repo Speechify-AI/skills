@@ -54,5 +54,4 @@ changing facts here. Never state the list from memory — confirm live.
 - Using an English-only model for non-English text.
 - Voice/language mismatch (voice doesn't cover the requested language).
 
-See the `multilingual` recipe via [`speechify-cookbook`](../speechify-cookbook/SKILL.md)
-and the `multilingual-voiceover` demo via [`speechify-demos`](../speechify-demos/SKILL.md).
+See the `multilingual` recipe via [`speechify-cookbook`](../speechify-cookbook/SKILL.md).
