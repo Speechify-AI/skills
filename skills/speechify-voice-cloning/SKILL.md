@@ -9,7 +9,7 @@ description: >
 license: MIT
 metadata:
   author: Speechify
-  version: 0.1.0
+  version: 0.2.0
   requires:
     env: [SPEECHIFY_API_KEY]
 ---
@@ -36,16 +36,16 @@ consent for the source recording before proceeding.
    plus a `consent_recording` file (a spoken-consent clip, ~5–30s, ≤25 MB) when
    creating the voice. This is the default from `Speechify-Version: 2026-09-13`;
    omitting it returns a `400`.
-3. Create the voice — `POST /v1/voices` / `client.voices.create()`. Verify the
+3. Create the voice — `POST /v1/voices`. Verify the
    exact request shape live — it changes.
 4. Use the returned `voice_id` in `POST /v1/audio/speech` or the streaming
    endpoints, exactly like a stock voice. Cloned voices also appear in
-   `voices.list()` (with `type: personal`).
+   `GET /v1/voices` (with `type: personal`).
 
 ## Verify first
 The create-voice endpoint path, accepted sample formats, and duration limits are
 volatile — confirm against the live docs / `speechify-docs` before implementing.
-List your cloned voices with `voices.list()` (they appear alongside stock voices).
+List your cloned voices with `GET /v1/voices` (they appear alongside stock voices).
 
 ## Common mistakes
 - Noisy, multi-speaker, or too-short samples → poor clones.

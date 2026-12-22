@@ -9,7 +9,7 @@ description: >
 license: MIT
 metadata:
   author: Speechify
-  version: 0.1.0
+  version: 0.2.0
 ---
 
 # Speechify cookbook
@@ -22,9 +22,8 @@ The Speechify cookbook (`Speechify-AI/cookbook`) holds small, runnable recipes.
 Match the user's task to a recipe, then adapt it.
 
 ## Two axes
-- **Language / mode:** `bash/native`, `python/native`, `python/sdk`,
-  `typescript/native`, `typescript/sdk`. "native" = raw REST; "sdk" = official
-  SDK (see [`speechify-sdks`](../speechify-sdks/SKILL.md)).
+- **Language:** `typescript` (`fetch`), `python` (`requests`), `bash` (`curl`). Every
+  recipe is plain HTTP.
 - **Topic:** the capability you want.
 
 ## Topics (recipe → skill)
@@ -46,4 +45,4 @@ The recipe set grows and paths change. Confirm the current list and exact path
 via the `speechify-docs` MCP or the cookbook repo before linking a user to one —
 the table above is a map, not a guarantee.
 
-Path shape: `recipes/audio/<language>/<native|sdk>/<topic>/`.
+Path shape: `recipes/audio/<language>/native/<topic>/`.

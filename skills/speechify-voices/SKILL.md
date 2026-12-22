@@ -9,7 +9,7 @@ description: >
 license: MIT
 metadata:
   author: Speechify
-  version: 0.1.0
+  version: 0.2.0
   requires:
     env: [SPEECHIFY_API_KEY]
 ---
@@ -31,8 +31,7 @@ curl -s https://api.speechify.ai/v1/voices \
   -H "Authorization: Bearer $SPEECHIFY_API_KEY"
 ```
 
-Or via SDK: `client.voices.list()` (Python / TypeScript). See
-[`speechify-sdks`](../speechify-sdks/SKILL.md).
+The list is paged: pass `next_cursor` back as `cursor` until `has_more` is `false`.
 
 ## Choosing
 Each voice carries metadata — confirmed fields include `id`, `display_name`,

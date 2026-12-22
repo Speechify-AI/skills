@@ -55,7 +55,7 @@ MCP isn't present.
 | `speechify-audio-formats` | Pick the right output format (web, telephony, PCM). |
 | `speechify-models` | Model selection + deprecation/version discipline. |
 | `speechify-voice-agents` | Speechify as the TTS leg in LiveKit / Pipecat / Vapi / Twilio / AI SDK. |
-| `speechify-sdks` | Install/init the Python & TypeScript SDKs; native vs SDK. |
+| `speechify-sdks` | The SDKs are retired: call the API over HTTP, and move a project off them. |
 | `speechify-cli` | Install and use the `speechify` CLI (`@speechify/cli`) from a terminal/CI. |
 | `speechify-setup-mcp` | Connect the hosted Speechify docs MCP (`docs.speechify.ai/_mcp/server`) to your editor. |
 | `speechify-cookbook` | Match a task to one of the cookbook recipes. |
@@ -73,7 +73,8 @@ them in:
   up if it isn't connected.
 - **Docs** — `https://docs.speechify.ai` (append `.md` to any page for
   agent-readable Markdown).
-- **SDKs** — `models.list()` / `voices.list()` return the current catalogue.
+- **Catalogue calls** — `GET /v1/audio/models` and `GET /v1/voices` return what is
+  live now.
 
 If a fact isn't confirmed by one of those, the skill tells the agent to go check
 rather than guess.

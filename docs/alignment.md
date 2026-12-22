@@ -48,16 +48,16 @@ Surveyed 2026-09. All figures are the published, first-party skill sets.
 
 ## Speechify's product surface (what our skills must cover)
 
-From the API reference, SDKs, cookbook (63 recipes), and demos (26):
+From the API reference, cookbook, and demos:
 
 - **TTS** — `POST /v1/audio/speech` (text or SSML → audio + speech marks + billing in one JSON response).
 - **Streaming** — `POST /v1/audio/stream` and `POST /v1/audio/stream/with-timestamps` (SSE; `speech.chunk` / `speech.done` events; base64 audio; `Speechify-Audio-Content-Type` header).
-- **Models** — `simba-3.2` (English, lowest latency), `simba-3.0` (multilingual: en, de, es, fr, it, pt). Legacy `simba-english` / `simba-multilingual` are retiring (`400 model_retired` after 2026-09-21; off 2026-11-21). Verify the live list via `models.list()`.
+- **Models** — `simba-3.2` (English, lowest latency), `simba-3.0` (multilingual: en, de, es, fr, it, pt). Legacy `simba-english` / `simba-multilingual` are retiring (`400 model_retired` after 2026-09-21; off 2026-11-21). Verify the live list via `GET /v1/audio/models`.
 - **Voices** — list / filter / metadata; **voice cloning** from a 10–30s sample.
 - **Speech marks** — word/char timestamps; times are absolute ms from synthesis start.
 - **SSML + emotion**, **multilingual**, **output formats** (`mp3`/`wav`/`ogg`/`aac`; granular `output_format`: `pcm_16000`, `pcm_24000`, `ulaw_8000`, `mp3_24000_128`, …), **watermark**, **version pinning / idempotency**, **error handling**.
 - **Auth** — `Authorization: Bearer sk_…`; base URL `https://api.speechify.ai/v1/`.
-- **SDKs** — Python (`Speechify-AI/sdk-python`) and TypeScript (`Speechify-AI/sdk-typescript`); plus a Speechify CLI.
+- **Plain HTTP** — the Python and TypeScript SDK packages are no longer supported; the Speechify CLI is.
 - **Integrations (demos)** — LiveKit (Node + Python), Pipecat, Vapi, Twilio, Vercel AI SDK, Mastra, Deepgram shim, Discord, Slack.
 
 Speechify is **TTS-first** (not an STT vendor). The set therefore centres on
@@ -88,12 +88,12 @@ architecture-first like LiveKit, journey-organised like Deepgram.
 ### Tier 2 — Integration / voice agents
 - **`speechify-voice-agents`** — use Speechify as the TTS leg inside realtime voice agents (LiveKit, Pipecat, Vapi, Twilio) and the Vercel AI SDK / Mastra; latency, barge-in, streaming into the pipeline.
 
-### Tier 3 — SDK, tooling & discovery
-- **`speechify-sdks`** — install/init the Python & TypeScript SDKs; native REST vs SDK; when to use which.
+### Tier 3 — Tooling & discovery
+- **`speechify-sdks`** — the SDKs are retired: call the API over HTTP, and move a project off them. Keeps its name so "use the Speechify SDK" still lands somewhere useful.
 - **`speechify-cli`** — install and use the `speechify` CLI (`@speechify/cli`) from a terminal / CI.
 - **`speechify-setup-mcp`** — connect the hosted `speechify-docs` MCP (`docs.speechify.ai/_mcp/server`) to the user's editor.
-- **`speechify-cookbook`** — match a task to one of the 63 cookbook recipes.
-- **`speechify-demos`** — match a use case to one of the 26 clonable demos.
+- **`speechify-cookbook`** — match a task to a cookbook recipe.
+- **`speechify-demos`** — match a use case to a clonable demo.
 
 Every skill also carries a standing nudge: if the `speechify-docs` MCP isn't
 connected, offer to set it up (via `speechify-setup-mcp`) so the agent can answer
@@ -104,8 +104,6 @@ Speechify technical questions and verify facts from the live source.
 Patterns worth adopting as the repo matures, tracked here so the omission is a
 decision, not a gap:
 
-- **Per-SDK × product skills** (Deepgram model) — only if the SDK surface grows
-  enough that folding language examples into each product skill stops scaling.
 - **MCP-driver skills** (ElevenLabs `agents-platform`) — a skill that *operates a
   Speechify account* via MCP rather than writing app code.
 - **An agent-lifecycle "Architect" set** (ElevenLabs) — build → tools → test →

@@ -9,7 +9,7 @@ description: >
 license: MIT
 metadata:
   author: Speechify
-  version: 0.1.0
+  version: 0.2.0
   requires:
     env: [SPEECHIFY_API_KEY]
 ---
@@ -29,10 +29,10 @@ is *possible*; `language` selects what you *get*.
 ## Steps
 1. Pick a multilingual model — e.g. `simba-3.0` covers English plus German,
    Spanish, French, Italian, and Portuguese (locales such as `es-ES` / `es-MX`).
-   **Verify the current language list and model** via `models.list()` /
+   **Verify the current language list and model** via `GET /v1/audio/models` /
    `speechify-docs` — it grows.
 2. Pick a voice that supports that model and language via
-   [`speechify-voices`](../speechify-voices/SKILL.md) (`voices.list()`), filtering
+   [`speechify-voices`](../speechify-voices/SKILL.md) (`GET /v1/voices`), filtering
    on language/locale.
 3. Set the `language` field to your target BCP-47 tag (e.g. `es-ES`) — or leave
    it unset to fall back to the voice's locale.
