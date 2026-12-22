@@ -57,4 +57,4 @@ relying on a specific tag — an unsupported tag may be ignored or error.
 - Assuming a tag works on every model — emotion/prosody support varies by model
   ([`speechify-models`](../speechify-models/SKILL.md)).
 
-See the `ssml-emotion` recipe via [`speechify-cookbook`](../speechify-cookbook/SKILL.md).
+Runnable examples: [SSML](https://docs.speechify.ai/build/guides/text-to-speech/ssml).

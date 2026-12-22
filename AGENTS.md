@@ -40,5 +40,5 @@ detail; this file carries the golden rules that apply to all of them.
 - Auth: `Authorization: Bearer <SPEECHIFY_API_KEY>`
 - Plain HTTP only: the SDK packages (`speechify-api`, `@speechify/api`,
   `@speechify/api-sdk`) are no longer supported. Never install one (see `speechify-sdks`)
-- Recipes: the Speechify cookbook (see `speechify-cookbook`)
+- Code examples: the guides and API reference at `https://docs.speechify.ai/build` (append `.md`)
 - Framework guides (LiveKit, Pipecat, Vapi, Deepgram, Vercel AI SDK): `https://docs.speechify.ai/build/guides/integrations`

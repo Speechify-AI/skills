@@ -58,5 +58,5 @@ the docs/changelog.
 - Hardcoding a retired model → `400 model_retired`. Migrate before the cutoff.
 - Assuming a default model — always specify.
 
-See the `list-models` and `version-pinning-and-idempotency` recipes via
-[`speechify-cookbook`](../speechify-cookbook/SKILL.md).
+Runnable examples: [List models](https://docs.speechify.ai/build/api-reference/v1/audio/models) and
+[API versioning](https://docs.speechify.ai/build/guides/concepts/api-versioning).

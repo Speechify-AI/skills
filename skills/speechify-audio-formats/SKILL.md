@@ -69,4 +69,4 @@ list via the `400` error body, `https://docs.speechify.ai` (append `.md`), or
 - Wrong sample rate into a telephony/agent transport (see
   [`speechify-voice-agents`](../speechify-voice-agents/SKILL.md)).
 
-See the `output-formats` recipe via [`speechify-cookbook`](../speechify-cookbook/SKILL.md).
+Runnable examples: [Audio formats](https://docs.speechify.ai/build/guides/concepts/audio-formats).
