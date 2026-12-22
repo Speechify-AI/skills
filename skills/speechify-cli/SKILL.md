@@ -5,12 +5,12 @@ description: >
   drive the API from the terminal — synthesize speech, list voices, and hit any
   endpoint. Use when the user wants to "use Speechify from the command line",
   "install the Speechify CLI", "run speechify say", "log in to the CLI", or script
-  TTS in a shell/CI. For app code use the SDKs (`speechify-sdks`); for connecting
-  the docs MCP see `speechify-setup-mcp`.
+  TTS in a shell/CI. For app code call the API over HTTP
+  (`speechify-text-to-speech`); for connecting the docs MCP see `speechify-setup-mcp`.
 license: MIT
 metadata:
   author: Speechify
-  version: 0.1.0
+  version: 0.2.0
   requires:
     env: [SPEECHIFY_API_KEY]
 ---

@@ -55,7 +55,7 @@ formats, version dates). Reference the live source instead:
 
 - `speechify-docs` MCP
 - `https://docs.speechify.ai` (append `.md` to any page)
-- SDK discovery calls (`models.list()`, `voices.list()`)
+- Catalogue calls (`GET /v1/audio/models`, `GET /v1/voices`)
 
 A skill that hardcodes a model ID will rot. A skill that tells the agent how to
 find the current one will not. See `docs/alignment.md` for the full rationale.

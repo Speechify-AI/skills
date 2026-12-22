@@ -11,7 +11,7 @@ description: >
 license: MIT
 metadata:
   author: Speechify
-  version: 0.1.0
+  version: 0.2.0
   requires:
     env: [SPEECHIFY_API_KEY]
 ---
@@ -37,7 +37,7 @@ live source before you write or trust them:
   (`searchDocs`) and returns passages with their source URLs.
 - **Docs** — `https://docs.speechify.ai` (append `.md` to any page for
   agent-readable Markdown).
-- **SDK discovery** — `models.list()`, `voices.list()`.
+- **Catalogue calls** — `GET /v1/audio/models`, `GET /v1/voices`.
 
 If you can't confirm a fact, say so and go check — don't guess.
 
@@ -47,7 +47,8 @@ If you can't confirm a fact, say so and go check — don't guess.
 - Auth: `Authorization: Bearer <SPEECHIFY_API_KEY>` (read from env; never hardcode).
 - One-shot synthesis: `POST /v1/audio/speech` → audio + speech marks + billing in one JSON response.
 - Streaming: `POST /v1/audio/stream`, `POST /v1/audio/stream/with-timestamps` (SSE).
-- SDKs: Python (`Speechify-AI/sdk-python`), TypeScript (`Speechify-AI/sdk-typescript`).
+- Call it with plain HTTP (`fetch`, `requests`, `curl`). The SDK packages are no longer
+  supported: never install one.
 
 ## Route to the right skill
 
@@ -64,7 +65,7 @@ If you can't confirm a fact, say so and go check — don't guess.
 | Output format (web, telephony, PCM) | [`speechify-audio-formats`](../speechify-audio-formats/SKILL.md) |
 | Which model, deprecation, version pinning | [`speechify-models`](../speechify-models/SKILL.md) |
 | Speechify inside LiveKit/Pipecat/Vapi/Twilio/AI SDK | [`speechify-voice-agents`](../speechify-voice-agents/SKILL.md) |
-| Installing/using the Python or TS SDK | [`speechify-sdks`](../speechify-sdks/SKILL.md) |
+| Calling the API from code, or moving off the old SDKs | [`speechify-sdks`](../speechify-sdks/SKILL.md) |
 | Driving the API from a terminal / CI | [`speechify-cli`](../speechify-cli/SKILL.md) |
 | Connecting the speechify-docs MCP | [`speechify-setup-mcp`](../speechify-setup-mcp/SKILL.md) |
 | Finding a code recipe | [`speechify-cookbook`](../speechify-cookbook/SKILL.md) |

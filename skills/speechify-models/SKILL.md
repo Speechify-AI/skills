@@ -9,7 +9,7 @@ description: >
 license: MIT
 metadata:
   author: Speechify
-  version: 0.1.0
+  version: 0.2.0
   requires:
     env: [SPEECHIFY_API_KEY]
 ---
@@ -29,7 +29,7 @@ curl -s https://api.speechify.ai/v1/audio/models \
   -H "Authorization: Bearer $SPEECHIFY_API_KEY"
 ```
 
-Or `client.models.list()` (SDK), or the `speechify-docs` MCP.
+Or ask the `speechify-docs` MCP.
 
 ## Current shape (verify before relying on it)
 As of writing:
@@ -51,8 +51,7 @@ the docs/changelog.
 ## Pin for reproducibility
 - Set `model` explicitly on every request — don't rely on the `simba-3.0` default.
 - Pin the API version with the `Speechify-Version` header (a dated value, e.g.
-  `2026-09-13`) so behaviour is stable across changes. The SDKs expose this as a
-  `version` option ([`speechify-sdks`](../speechify-sdks/SKILL.md)).
+  `2026-09-13`) so behaviour is stable across changes.
 - Use idempotency practices for retried requests.
 
 ## Common mistakes

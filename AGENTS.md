@@ -10,7 +10,7 @@ detail; this file carries the golden rules that apply to all of them.
    voice IDs, endpoints, request fields, output formats, and API version dates
    change. Before you write or trust any of them, confirm against the
    `speechify-docs` MCP, `https://docs.speechify.ai` (append `.md` to any page),
-   or an SDK call (`models.list()`, `voices.list()`). If you can't confirm it,
+   or a catalogue call (`GET /v1/audio/models`, `GET /v1/voices`). If you can't confirm it,
    say so — don't guess. **If the `speechify-docs` MCP isn't connected, offer to
    set it up** (`speechify-setup-mcp`, hosted at `https://docs.speechify.ai/_mcp/server`)
    so you can answer Speechify technical questions from the live source.
@@ -38,6 +38,7 @@ detail; this file carries the golden rules that apply to all of them.
 
 - Base URL: `https://api.speechify.ai/v1/`
 - Auth: `Authorization: Bearer <SPEECHIFY_API_KEY>`
-- SDKs: `Speechify-AI/sdk-python`, `Speechify-AI/sdk-typescript`
+- Plain HTTP only: the SDK packages (`speechify-api`, `@speechify/api`,
+  `@speechify/api-sdk`) are no longer supported. Never install one (see `speechify-sdks`)
 - Recipes: the Speechify cookbook (see `speechify-cookbook`)
 - Runnable demos: the Speechify demos repo (see `speechify-demos`)

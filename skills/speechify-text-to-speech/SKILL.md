@@ -10,7 +10,7 @@ description: >
 license: MIT
 metadata:
   author: Speechify
-  version: 0.1.0
+  version: 0.2.0
   requires:
     env: [SPEECHIFY_API_KEY]
 ---
@@ -28,8 +28,8 @@ playback, use [`speechify-streaming`](../speechify-streaming/SKILL.md).
 
 ## Verify first
 `voice_id`, `model`, and the accepted `output_format` values change. Confirm the
-current ones via `voices.list()` / `models.list()`, the `speechify-docs` MCP, or
-`https://docs.speechify.ai` before hardcoding them. See
+current ones via `GET /v1/voices` / `GET /v1/audio/models`, the `speechify-docs` MCP,
+or `https://docs.speechify.ai` before hardcoding them. See
 [`speechify-models`](../speechify-models/SKILL.md) and
 [`speechify-voices`](../speechify-voices/SKILL.md).
 
@@ -37,7 +37,7 @@ current ones via `voices.list()` / `models.list()`, the `speechify-docs` MCP, or
 - `input` (required) — text or SSML, up to **2,000 characters** per request for
   `/v1/audio/speech`. (The streaming endpoint allows longer input — see
   [`speechify-streaming`](../speechify-streaming/SKILL.md).)
-- `voice_id` (required) — a voice identifier from `voices.list()`.
+- `voice_id` (required) — a voice identifier from `GET /v1/voices`.
 - `model` (optional) — defaults to `simba-3.0`. **Always set it explicitly** so
   behaviour is stable and you control the deprecation clock (see
   [`speechify-models`](../speechify-models/SKILL.md)).
@@ -56,7 +56,7 @@ curl -s https://api.speechify.ai/v1/audio/speech \
   -H "Content-Type: application/json" \
   -d '{
     "input": "Hello from Speechify.",
-    "voice_id": "<voice-id-from-voices.list>",
+    "voice_id": "<voice-id>",
     "model": "<current-model>",
     "audio_format": "mp3"
   }'
@@ -67,11 +67,11 @@ The response is JSON: base64-encoded `audio_data`, plus `audio_format`,
 base64 to write the audio file. (Confirm the current field set against the live
 API reference.)
 
-## Quick start (SDK)
-Prefer the Python or TypeScript SDK for typed access and base64 handling — see
-[`speechify-sdks`](../speechify-sdks/SKILL.md) and
-[`speechify-cookbook`](../speechify-cookbook/SKILL.md) for the `quickstart` recipe
-in your language.
+## In Python or TypeScript
+Call the same endpoint with `requests` or `fetch`. The `quickstart` recipe has both
+([`speechify-cookbook`](../speechify-cookbook/SKILL.md)). Do not install
+`speechify-api` or `@speechify/api`: they are no longer supported
+([`speechify-sdks`](../speechify-sdks/SKILL.md)).
 
 ## Common mistakes
 - Treating the response as raw audio bytes — it's JSON with **base64** audio;
